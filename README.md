@@ -1,9 +1,9 @@
-# 💼 Job Market Insights — Advanced Dashboard  
+# 💼 Job Market Insights — Dashboard  
 
 An **interactive data visualization dashboard** built with **Streamlit, Plotly, and Azure App Service**, designed to explore and analyze **job postings (Data Scientist roles)**.  
 This project transforms raw job postings into **insightful charts, metrics, and trends** that reveal the state of the market — salaries, skills, top companies, industries, and hiring patterns.  
 
-🌐 **Live Demo:** [https://<your-app-name>.azurewebsites.net](https://<your-app-name>.azurewebsites.net)  
+🌐 **Live Demo:** [https://<your-app-name>.azurewebsites.net](https://job-insights-dashboard-dsfthrcxa2dshudc.centralindia-01.azurewebsites.net/)  
 📊 **Dataset:** Kaggle — *Job Postings (Data Scientist)* (3,909 rows)  
 
 ---
@@ -21,11 +21,6 @@ This project transforms raw job postings into **insightful charts, metrics, and 
 
 ---
 
-## 🖼️ Preview  
-
-*(Add screenshots of your dashboard here — e.g., Salary Distribution, Industry Pie Chart, Word Cloud, Easy Apply table)*  
-
----
 
 ## 🛠️ Tech Stack  
 
